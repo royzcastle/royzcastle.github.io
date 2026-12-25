@@ -171,10 +171,13 @@
         <div>
           <div class="kpi-grid" aria-live="polite">
             <div class="kpi-box"><strong id="hrsSaved">0</strong><span>Annual Hours Reclaimed</span></div>
-            <div class="kpi-box"><strong id="hkdSaved">HK$0</strong><span>Annual Gross Capacity Value</span></div>
+            <div class="kpi-box"><strong id="hkdSaved">HK$0</strong><span>Annual Net Capacity Value (post-18% OPEX)</span></div>
             <div class="kpi-box"><strong id="fteEq">0.0 FTE</strong><span>Re-deployable Capacity</span></div>
-            <div class="kpi-box"><strong id="payback">0 mo</strong><span>Estimated Platform Payback</span></div>
+            <div class="kpi-box"><strong id="payback">0 mos</strong><span>Phased Platform Payback (incl. 90d build)</span></div>
           </div>
+          <p style="margin:10px 0 0;font-size:11.5px;color:#475569;line-height:1.5;">
+            *Conservative CFO assumptions: HK$1.8M Phase-1 CoE build &amp; integration, 18% annual cloud/LLM run-rate OPEX deducted, 90-day staged ramp-up window, and 1,920 hrs/FTE.
+          </p>
           <div class="action-row">
             <button type="button" class="btn-exec" onclick="window.print()">Print Board Summary (PDF)</button>
             <a class="btn-exec secondary" href="https://github.com/royzcastle/enterprise-erp-iso20022-ai-bridge" target="_blank" rel="noopener noreferrer">View ERP &amp; ISO 20022 Reference Repo ↗</a>
@@ -252,12 +255,13 @@
 
       const annualHours = Math.round((docs * 12 * mins * stp) / 60);
       const grossHKD = annualHours * rate;
+      const netHKD = grossHKD * 0.82;
       const fte = annualHours / 1920;
-      const implBudgetHKD = 1200000;
-      const paybackMonths = grossHKD > 0 ? Math.max(1, Math.round((implBudgetHKD / grossHKD) * 12)) : 0;
+      const implBudgetHKD = 1800000;
+      const paybackMonths = netHKD > 0 ? Math.max(4, Math.round(3 + (implBudgetHKD / netHKD) * 12)) : 0;
 
       document.getElementById("hrsSaved").textContent = annualHours.toLocaleString() + " hrs";
-      document.getElementById("hkdSaved").textContent = "HK$" + (grossHKD / 1e6).toFixed(2) + "M";
+      document.getElementById("hkdSaved").textContent = "HK$" + (netHKD / 1e6).toFixed(2) + "M";
       document.getElementById("fteEq").textContent = fte.toFixed(1) + " FTE";
       document.getElementById("payback").textContent = paybackMonths + " mos";
     }

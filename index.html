@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0b1f3a" />
   <meta name="description" content="Enterprise AI, Solution Architecture & Digital Transformation Executive Portfolio (Hong Kong) — Interactive Agentic AI, IAM/IGA/PAM, ISO 20022, FinOps Eval & 90-Day AI CoE Reference Showcases." />
   <title>Enterprise AI, Architecture &amp; Transformation — Executive Portfolio (HK)</title>
-  <link rel="stylesheet" href="assets/index.css?v=3" />
+  <link rel="stylesheet" href="assets/index.css?v=4" />
 </head>
 <body>
   <svg class="sprite" aria-hidden="true">
@@ -38,17 +38,16 @@
       </div>
 
       <div class="cred-strip" aria-label="Verified Credentials and Delivery Scale">
-        <span><strong>HKU</strong> M.Sc. Computer Science</span>
-        <span><strong>Google Cloud</strong> Professional ML Engineer</span>
-        <span><strong>PMP</strong> &amp; <strong>PSM II</strong></span>
-        <span><strong>SAP</strong> FI / SD / ABAP · <strong>IBM</strong> DBA</span>
-        <span><strong>1,500+</strong> Cloud &amp; EIM Envs</span>
-        <span><strong>200+</strong> APIs &amp; ISO 20022 H2H</span>
-        <span><strong>粵 / 普 / EN</strong> Trilingual HK Local</span>
+        <span data-i18n="cred1">HKU M.Sc. Computer Science</span>
+        <span data-i18n="cred2">Google Cloud Professional ML Engineer</span>
+        <span data-i18n="cred3">PMP &amp; PSM II</span>
+        <span data-i18n="cred4">3x SAP Certified (FI/SD/ABAP) · IBM DBA</span>
+        <span data-i18n="cred5">1,500+ Cloud &amp; EIM Envs</span>
+        <span data-i18n="cred6">200+ APIs · ISO 20022 H2H</span>
+        <span data-i18n="cred7">Trilingual HK Local (粵 / 普 / EN)</span>
       </div>
     </header>
 
-    <!-- Interactive Low-Friction Role Lens & JD Alignment Bar -->
     <section class="matcher-band" aria-label="Executive Role Alignment and JD Matcher">
       <div class="matcher-head">
         <div>
@@ -61,12 +60,12 @@
       </div>
 
       <div class="track-pills" role="tablist" aria-label="Executive role tracks">
-        <button type="button" class="track-pill" role="tab" data-track="all" aria-selected="true" data-i18n="tAll">All Showcases (6)</button>
-        <button type="button" class="track-pill" role="tab" data-track="agentic-ai" aria-selected="false" data-i18n="tAi">Agentic AI &amp; GenAI Architect</button>
-        <button type="button" class="track-pill" role="tab" data-track="it-leadership" aria-selected="false" data-i18n="tIt">Head of IT &amp; Digital Transformation</button>
-        <button type="button" class="track-pill" role="tab" data-track="enterprise-sap" aria-selected="false" data-i18n="tEa">Principal EA, SAP &amp; Integration</button>
-        <button type="button" class="track-pill" role="tab" data-track="cyber-iam" aria-selected="false" data-i18n="tSec">Cybersecurity, IAM/IGA &amp; AI Identity</button>
-        <button type="button" class="track-pill" role="tab" data-track="pmo-delivery" aria-selected="false" data-i18n="tPmo">Executive PMO &amp; AI Delivery</button>
+        <button type="button" class="track-pill" role="tab" tabindex="0" data-track="all" aria-selected="true" data-i18n="tAll">All Showcases (6)</button>
+        <button type="button" class="track-pill" role="tab" tabindex="-1" data-track="agentic-ai" aria-selected="false" data-i18n="tAi">Agentic AI &amp; GenAI Architect</button>
+        <button type="button" class="track-pill" role="tab" tabindex="-1" data-track="it-leadership" aria-selected="false" data-i18n="tIt">Head of IT &amp; Digital Transformation</button>
+        <button type="button" class="track-pill" role="tab" tabindex="-1" data-track="enterprise-sap" aria-selected="false" data-i18n="tEa">Principal EA, SAP &amp; Integration</button>
+        <button type="button" class="track-pill" role="tab" tabindex="-1" data-track="cyber-iam" aria-selected="false" data-i18n="tSec">Cybersecurity, IAM/IGA &amp; AI Identity</button>
+        <button type="button" class="track-pill" role="tab" tabindex="-1" data-track="pmo-delivery" aria-selected="false" data-i18n="tPmo">Executive PMO &amp; AI Delivery</button>
       </div>
 
       <div id="trackBrief" class="track-brief" aria-live="polite"></div>
@@ -74,13 +73,13 @@
       <div id="jdDrawer" class="jd-drawer" hidden>
         <div class="jd-samples">
           <span class="jd-sample-label" data-i18n="sampleLabel">Try a typical HK 80k–250k/m mandate:</span>
-          <button type="button" class="sample-chip" data-sample="wealthtech">Deputy CTO / Enterprise AI Architect</button>
-          <button type="button" class="sample-chip" data-sample="hsbc">Agentic AI &amp; Identity Delegation</button>
-          <button type="button" class="sample-chip" data-sample="bankdt">Bank / Insurer Digital Transformation</button>
-          <button type="button" class="sample-chip" data-sample="saphead">Head of IT / SAP &amp; ISO 20022</button>
+          <button type="button" class="sample-chip" data-sample="wealthtech" data-i18n="smp1">Deputy CTO / Enterprise AI Architect</button>
+          <button type="button" class="sample-chip" data-sample="hsbc" data-i18n="smp2">Agentic AI &amp; Identity Delegation</button>
+          <button type="button" class="sample-chip" data-sample="bankdt" data-i18n="smp3">Bank / Insurer Digital Transformation</button>
+          <button type="button" class="sample-chip" data-sample="saphead" data-i18n="smp4">Head of IT / SAP &amp; ISO 20022</button>
         </div>
         <label class="sr-only" for="jdInput">Paste job description</label>
-        <textarea id="jdInput" rows="4" placeholder="Paste any Hong Kong AI / Architecture / IT Leadership JD here to instantly inspect domain overlap, matched credentials, live sandboxes, and Day-1 execution focus..."></textarea>
+        <textarea id="jdInput" rows="4" data-i18n-placeholder="jdPlaceholder" placeholder="Paste any Hong Kong AI / Architecture / IT Leadership JD (English or 中文) here to inspect domain alignment, matched credentials, and live sandboxes..."></textarea>
         <div class="jd-actions">
           <button type="button" id="analyzeJdBtn" class="analyze-btn" data-i18n="analyzeBtn">Run Instant Alignment Check</button>
           <button type="button" id="clearJdBtn" class="clear-btn" data-i18n="clearBtn">Reset</button>
@@ -114,11 +113,11 @@
               </svg>
             </div>
             <div class="card-body">
-              <div class="card-meta"><span>EXECUTIVE REPORTING · MICROSOFT TEAMS</span><span class="card-arrow">↗</span></div>
-              <h3>AI Executive Brief</h3>
-              <p>CEO-Office flash-report intelligence dashboard with sideload-ready Microsoft Teams Adaptive Cards and KPI anomaly synthesis.</p>
-              <div class="card-signals"><span>CEO Office SOP</span><span>Teams Adaptive Card</span><span>KPI Narrative</span></div>
-              <div class="card-foot"><span class="enter">Explore Sandbox <b>→</b></span><span class="quick">Interactive view</span></div>
+              <div class="card-meta"><span data-i18n="c1Meta">EXECUTIVE REPORTING · MICROSOFT TEAMS</span><span class="card-arrow">↗</span></div>
+              <h3 data-i18n="c1Title">AI Executive Brief</h3>
+              <p data-i18n="c1Desc">CEO-Office flash-report intelligence dashboard with sideload-ready Microsoft Teams Adaptive Cards and KPI anomaly synthesis.</p>
+              <div class="card-signals"><span data-i18n="c1s1">CEO Office SOP</span><span data-i18n="c1s2">Teams Adaptive Card</span><span data-i18n="c1s3">KPI Narrative</span></div>
+              <div class="card-foot"><span class="enter" data-i18n="exploreLbl">Explore Sandbox →</span><span class="quick" data-i18n="qInteractive">Interactive view</span></div>
             </div>
           </a>
 
@@ -137,11 +136,11 @@
               </svg>
             </div>
             <div class="card-body">
-              <div class="card-meta"><span>AGENTIC GOVERNANCE · GUARDRAIL POC</span><span class="card-arrow">↗</span></div>
-              <h3>Governed Agentic Stack</h3>
-              <p>Five-layer control-bounded RAG &amp; tool execution stack: permission-aware retrieval, scoped actions, human approval gates, and audit lineage.</p>
-              <div class="card-signals"><span>5 control layers</span><span>Permission-aware RAG</span><span>Audit lineage</span></div>
-              <div class="card-foot"><span class="enter">Explore Sandbox <b>→</b></span><span class="quick">Interactive + Python SDK</span></div>
+              <div class="card-meta"><span data-i18n="c2Meta">AGENTIC GOVERNANCE · GUARDRAIL POC</span><span class="card-arrow">↗</span></div>
+              <h3 data-i18n="c2Title">Governed Agentic Stack</h3>
+              <p data-i18n="c2Desc">Five-layer control-bounded RAG &amp; tool execution stack: permission-aware retrieval, scoped actions, human approval gates, and audit lineage.</p>
+              <div class="card-signals"><span data-i18n="c2s1">5 control layers</span><span data-i18n="c2s2">Permission-aware RAG</span><span data-i18n="c2s3">Audit lineage</span></div>
+              <div class="card-foot"><span class="enter" data-i18n="exploreLbl">Explore Sandbox →</span><span class="quick" data-i18n="qSdk">Interactive + Python SDK</span></div>
             </div>
           </a>
 
@@ -166,11 +165,11 @@
               </svg>
             </div>
             <div class="card-body">
-              <div class="card-meta"><span>IDENTITY · HKMA COMPLIANCE · NHI</span><span class="card-arrow">↗</span></div>
-              <h3>IGA, PAM &amp; AI Agent Identity</h3>
-              <p>Interactive financial-grade identity sandbox covering JML lifecycle, Segregation of Duties, Zero Standing Privilege, and AI agent delegation.</p>
-              <div class="card-signals"><span>JML &amp; SoD</span><span>Zero standing privilege</span><span>AI agents &amp; NHI</span></div>
-              <div class="card-foot"><span class="enter">Explore Sandbox <b>→</b></span><span class="quick">Interactive + Python SDK</span></div>
+              <div class="card-meta"><span data-i18n="c3Meta">IDENTITY · HKMA COMPLIANCE · NHI</span><span class="card-arrow">↗</span></div>
+              <h3 data-i18n="c3Title">IGA, PAM &amp; AI Agent Identity</h3>
+              <p data-i18n="c3Desc">Interactive financial-grade identity sandbox covering JML lifecycle, fleet Segregation of Duties, Zero Standing Privilege, and AI agent delegation.</p>
+              <div class="card-signals"><span data-i18n="c3s1">JML &amp; Fleet SoD</span><span data-i18n="c3s2">Zero standing privilege</span><span data-i18n="c3s3">AI agents &amp; NHI</span></div>
+              <div class="card-foot"><span class="enter" data-i18n="exploreLbl">Explore Sandbox →</span><span class="quick" data-i18n="qSdk">Interactive + Python SDK</span></div>
             </div>
           </a>
 
@@ -190,17 +189,17 @@
               </svg>
             </div>
             <div class="card-body">
-              <div class="card-meta"><span>HYPERAUTOMATION · SAP · ISO 20022</span><span class="card-arrow">↗</span></div>
-              <h3>Hyperautomation &amp; ISO 20022 Control</h3>
-              <p>Five-stage automation maturity across supply chain, banking, insurance, and asset management — anchored on SAP &amp; ISO 20022 Host-to-Host.</p>
-              <div class="card-signals"><span>5-stage evolution</span><span>ISO 20022 H2H</span><span>IDP / OCR</span></div>
-              <div class="card-foot"><span class="enter">Explore Sandbox <b>→</b></span><span class="quick">Interactive + Python SDK</span></div>
+              <div class="card-meta"><span data-i18n="c4Meta">HYPERAUTOMATION · SAP · ISO 20022</span><span class="card-arrow">↗</span></div>
+              <h3 data-i18n="c4Title">Hyperautomation &amp; ISO 20022 Control</h3>
+              <p data-i18n="c4Desc">Five-stage automation maturity across supply chain, banking, insurance, and asset management — anchored on SAP &amp; ISO 20022 Host-to-Host.</p>
+              <div class="card-signals"><span data-i18n="c4s1">5-stage evolution</span><span data-i18n="c4s2">ISO 20022 H2H</span><span data-i18n="c4s3">IDP / OCR</span></div>
+              <div class="card-foot"><span class="enter" data-i18n="exploreLbl">Explore Sandbox →</span><span class="quick" data-i18n="qSdk">Interactive + Python SDK</span></div>
             </div>
           </a>
 
           <a class="project-card tone-green" data-tracks="agentic-ai,cyber-iam,pmo-delivery" href="projects/multi-agent-eval/index.html">
             <div class="card-visual">
-              <span class="card-index">05 · NEW</span>
+              <span class="card-index">05</span>
               <svg class="card-icon"><use href="#i-cpu"></use></svg>
               <span class="card-code">EVAL / OPS</span>
               <svg class="card-viz" viewBox="0 0 190 84" aria-hidden="true">
@@ -213,17 +212,17 @@
               </svg>
             </div>
             <div class="card-body">
-              <div class="card-meta"><span>MULTI-AGENT ORCHESTRATION · FINOPS</span><span class="card-arrow">↗</span></div>
-              <h3>Multi-Agent Orchestration &amp; FinOps Eval</h3>
-              <p>Interactive fault-injection DAG trace, tiered LLM FinOps cost/latency simulator, and deterministic CI release-gate scorecard.</p>
-              <div class="card-signals"><span>DAG Fault Injection</span><span>FinOps Circuit Breaker</span><span>CI Eval Gates</span></div>
-              <div class="card-foot"><span class="enter">Explore Sandbox <b>→</b></span><span class="quick">Interactive + Python SDK</span></div>
+              <div class="card-meta"><span data-i18n="c5Meta">MULTI-AGENT ORCHESTRATION · FINOPS</span><span class="card-arrow">↗</span></div>
+              <h3 data-i18n="c5Title">Multi-Agent Orchestration &amp; FinOps Eval</h3>
+              <p data-i18n="c5Desc">Interactive fault-injection DAG trace, tiered LLM FinOps cost/latency simulator, and deterministic CI release-gate scorecard.</p>
+              <div class="card-signals"><span data-i18n="c5s1">DAG Fault Injection</span><span data-i18n="c5s2">FinOps Circuit Breaker</span><span data-i18n="c5s3">CI Eval Gates</span></div>
+              <div class="card-foot"><span class="enter" data-i18n="exploreLbl">Explore Sandbox →</span><span class="quick" data-i18n="qSdk">Interactive + Python SDK</span></div>
             </div>
           </a>
 
           <a class="project-card tone-amber" data-tracks="it-leadership,enterprise-sap,pmo-delivery" href="projects/enterprise-ai-blueprint/index.html">
             <div class="card-visual">
-              <span class="card-index">06 · NEW</span>
+              <span class="card-index">06</span>
               <svg class="card-icon"><use href="#i-layers"></use></svg>
               <span class="card-code">90D COE</span>
               <svg class="card-viz" viewBox="0 0 190 84" aria-hidden="true">
@@ -235,17 +234,16 @@
               </svg>
             </div>
             <div class="card-body">
-              <div class="card-meta"><span>AI COE · ERP MODERNIZATION · ROI</span><span class="card-arrow">↗</span></div>
-              <h3>90-Day Enterprise AI CoE &amp; ERP Blueprint</h3>
-              <p>Board-ready vertical architecture selector (Banking, Insurance, Conglomerate, Supply Chain, Public Sector), 30-60-90d PMO plan &amp; ROI modeler.</p>
-              <div class="card-signals"><span>5 HK Verticals</span><span>30-60-90d RAID</span><span>CFO ROI Modeler</span></div>
-              <div class="card-foot"><span class="enter">Explore Sandbox <b>→</b></span><span class="quick">Board-ready printable</span></div>
+              <div class="card-meta"><span data-i18n="c6Meta">AI COE · ERP MODERNIZATION · ROI</span><span class="card-arrow">↗</span></div>
+              <h3 data-i18n="c6Title">90-Day Enterprise AI CoE &amp; ERP Blueprint</h3>
+              <p data-i18n="c6Desc">Board-ready vertical architecture selector (Banking, Insurance, Conglomerate, Supply Chain, Public Sector), 30-60-90d PMO plan &amp; CFO ROI modeler.</p>
+              <div class="card-signals"><span data-i18n="c6s1">5 HK Verticals</span><span data-i18n="c6s2">30-60-90d RAID</span><span data-i18n="c6s3">CFO ROI Modeler</span></div>
+              <div class="card-foot"><span class="enter" data-i18n="exploreLbl">Explore Sandbox →</span><span class="quick" data-i18n="qBoard">Board-ready printable</span></div>
             </div>
           </a>
         </div>
       </section>
 
-      <!-- Open-Source Proof-of-Work Strip -->
       <section class="oss-band" aria-label="Open-Source Python Reference SDKs">
         <div class="section-bar">
           <div>
@@ -258,17 +256,17 @@
           <a class="oss-card" href="https://github.com/royzcastle/governed-agentic-ai-gateway" target="_blank" rel="noopener noreferrer">
             <span class="oss-tag">AGENTIC AI · RAG · FINOPS</span>
             <h3>governed-agentic-ai-gateway ↗</h3>
-            <p>RBAC/ABAC retrieval filter, MCP/tool guardrails with HITL warrants, FinOps circuit breaker, eval harness &amp; SHA-256 audit ledger.</p>
+            <p data-i18n="oss1Desc">RBAC/ABAC retrieval filter, parameter-bound one-time HITL warrants, FinOps circuit breaker, eval harness &amp; SHA-256 audit ledger.</p>
           </a>
           <a class="oss-card" href="https://github.com/royzcastle/nhi-agent-identity-governance" target="_blank" rel="noopener noreferrer">
             <span class="oss-tag">IAM · IGA · PAM · NHI</span>
             <h3>nhi-agent-identity-governance ↗</h3>
-            <p>Attenuated HMAC delegation warrants, composite Human+Agent SoD conflict engine, Zero-Standing-Privilege JIT PAM &amp; anomaly scorer.</p>
+            <p data-i18n="oss2Desc">Canonical-JSON HMAC delegation warrants, fleet-wide Human+Multi-NHI SoD conflict engine, Zero-Standing-Privilege JIT PAM &amp; risk scorer.</p>
           </a>
           <a class="oss-card" href="https://github.com/royzcastle/enterprise-erp-iso20022-ai-bridge" target="_blank" rel="noopener noreferrer">
             <span class="oss-tag">SAP ERP · ISO 20022 · STP</span>
             <h3>enterprise-erp-iso20022-ai-bridge ↗</h3>
-            <p>Deterministic ISO 20022 pain.001/camt.053 codec, canonical SAP FI normalizer &amp; confidence-gated AI reconciliation triage.</p>
+            <p data-i18n="oss3Desc">XXE-hardened ISO 20022 pain.001/camt.053 codec, canonical SAP FI normalizer &amp; confidence-gated AI reconciliation triage.</p>
           </a>
         </div>
       </section>
@@ -278,15 +276,12 @@
       <details class="legal">
         <summary data-i18n="scopeSummary">Confidentiality &amp; Scope Notice</summary>
         <div class="legal-body" data-i18n="scopeBody">
-          <strong>Confidentiality &amp; Scope Notice:</strong>
-          All showcases, reference SDKs, and architectural blueprints on this site are anonymized, synthetic reference models.
-          No proprietary source code, confidential employer documentation, live customer data, or personal PII is disclosed.
-          Metrics and sample outputs are illustrative. Nothing here constitutes financial, investment, or legal advice.
+          Confidentiality &amp; Scope Notice: All showcases, reference SDKs, and architectural blueprints on this site are anonymized, synthetic reference models. No proprietary source code, confidential employer documentation, live customer data, or personal PII is disclosed. Metrics and sample outputs are illustrative. Nothing here constitutes financial, investment, or legal advice.
         </div>
       </details>
     </footer>
   </div>
 
-  <script src="assets/index.js?v=3"></script>
+  <script src="assets/index.js?v=4"></script>
 </body>
 </html>

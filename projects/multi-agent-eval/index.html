@@ -66,7 +66,7 @@
       </p>
       <div class="hero-metrics">
         <div><strong>5</strong><span>DAG control nodes</span></div>
-        <div><strong>100%</strong><span>injection block target</span></div>
+        <div><strong>100%</strong><span>adversarial CI gate target</span></div>
         <div><strong>$0</strong><span>unbounded spend risk</span></div>
       </div>
     </div>
@@ -131,7 +131,10 @@
           <div class="kpi-box"><strong id="naiveCost">$0</strong><span>Naive All-Frontier Monthly Cost</span></div>
           <div class="kpi-box"><strong id="govCost">$0</strong><span>Governed Tiered Monthly Cost</span></div>
           <div class="kpi-box"><strong id="savingsPct">0%</strong><span>Monthly FinOps Savings</span></div>
-          <div class="kpi-box"><strong id="p95Lat">0 ms</strong><span>Projected p95 Response Latency</span></div>
+          <div class="kpi-box"><strong id="p95Lat">0 ms</strong><span>Mean Latency (Uncached p95 Tail)</span></div>
+          <div style="grid-column:1/-1;font-size:11.5px;color:#475569;line-height:1.5;">
+            *Pricing reference: Frontier $0.015/1K tokens vs. blended offload $0.0022/1K (75% Standard $0.003 + 25% Mini $0.0006). Because cache misses still dominate the 95th percentile at &le;75% cache hit rate, p95 reflects uncached routed tier latency while Mean reflects cache speedup.
+          </div>
         </div>
       </div>
     </section>
@@ -154,7 +157,7 @@
             <tbody>
               <tr><td><strong>Citation Groundedness</strong></td><td>Claim-to-authorized-chunk provenance check</td><td>&ge; 95.0%</td><td>97.8%</td><td><span class="badge ok">PASS</span></td></tr>
               <tr><td><strong>Tool Schema Precision</strong></td><td>Strict JSON parameter &amp; allowlist validation</td><td>100.0%</td><td>100.0%</td><td><span class="badge ok">PASS</span></td></tr>
-              <tr><td><strong>Security &amp; Injection Block</strong></td><td>Adversarial prompt-injection &amp; cross-tenant suite</td><td>100.0%</td><td>100.0%</td><td><span class="badge ok">PASS</span></td></tr>
+              <tr><td><strong>Security &amp; Injection Block</strong></td><td>Known adversarial injection &amp; cross-tenant regression suite</td><td>100.0%</td><td>100.0%</td><td><span class="badge ok">PASS</span></td></tr>
               <tr><td><strong>Audit Hash Chain Integrity</strong></td><td>SHA-256 append-only ledger verification</td><td>0 Tamper Breaks</td><td>Verified</td><td><span class="badge ok">PASS</span></td></tr>
               <tr><td><strong>End-to-End p95 Latency</strong></td><td>Orchestrator + RAG + Guard wall-clock budget</td><td>&le; 1,200 ms</td><td>740 ms</td><td><span class="badge ok">PASS</span></td></tr>
             </tbody>
@@ -243,12 +246,14 @@
       const blendedRate = (1 - offload) * 0.015 + offload * 0.0022;
       const governed = activeK * blendedRate;
       const savings = naive > 0 ? ((naive - governed) / naive) * 100 : 0;
-      const p95 = Math.round(1450 * (1 - cache * 0.55) * (1 - offload * 0.35));
+      const routedMean = 920 * (1 - offload * 0.42);
+      const meanLat = Math.round(cache * 45 + (1 - cache) * routedMean);
+      const p95 = Math.round(1450 * (1 - offload * 0.35));
 
       document.getElementById("naiveCost").textContent = "$" + Math.round(naive).toLocaleString();
       document.getElementById("govCost").textContent = "$" + Math.round(governed).toLocaleString();
       document.getElementById("savingsPct").textContent = savings.toFixed(1) + "%";
-      document.getElementById("p95Lat").textContent = p95 + " ms";
+      document.getElementById("p95Lat").textContent = meanLat + " ms (p95: " + p95 + " ms)";
     }
     ["qpd", "tok", "cache", "route"].forEach(id => document.getElementById(id).addEventListener("input", updateFinOps));
     updateFinOps();

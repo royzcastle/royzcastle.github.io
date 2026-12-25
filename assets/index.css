@@ -21,6 +21,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid #60a5fa; outline-offset: 2px; }
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -269,6 +270,6 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 @media print {
   body { background: #fff; }
   .page { box-shadow: none; }
-  .mast-actions, .jd-toggle-btn, .jd-drawer, .track-pills { display: none !important; }
+  .mast-actions, .matcher-head, .jd-toggle-btn, .jd-drawer, .track-pills { display: none !important; }
   .project-card { break-inside: avoid; box-shadow: none; }
 }
