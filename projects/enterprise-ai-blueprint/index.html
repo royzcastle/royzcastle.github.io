@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1f3a" />
+  <meta name="description" content="90-Day Enterprise AI Center of Excellence, Legacy ERP Modernization, ROI Calculator, and PMO RAID Governance Blueprint." />
+  <title>90-Day Enterprise AI CoE &amp; ERP Modernization Blueprint</title>
+  <link rel="stylesheet" href="../rag-stack/assets/gov.css?v=2" />
+  <style>
+    .ind-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .ind-btn {
+      font: inherit; font-size: 13px; font-weight: 700; padding: 9px 14px; border-radius: 10px;
+      border: 1px solid #cbd5e1; background: #fff; color: #0f172a; cursor: pointer;
+    }
+    .ind-btn[aria-pressed="true"] { background: #0b1f3a; color: #fff; border-color: #0b1f3a; }
+    .bp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .bp-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 15px; }
+    .bp-card h3 { margin: 0 0 8px; font-size: 14px; color: #0b1f3a; text-transform: uppercase; letter-spacing: .6px; }
+    .bp-card ul { margin: 0; padding-left: 18px; font-size: 13px; color: #334155; line-height: 1.65; }
+    .phase-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .phase-card { background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid #2563eb; border-radius: 12px; padding: 16px; }
+    .phase-card.p2 { border-top-color: #0f766e; }
+    .phase-card.p3 { border-top-color: #7c3aed; }
+    .phase-kicker { font-size: 11px; font-weight: 800; letter-spacing: 1px; color: #475569; }
+    .phase-card h3 { margin: 6px 0 8px; font-size: 16px; color: #0f172a; }
+    .phase-card ul { margin: 0; padding-left: 18px; font-size: 13px; color: #334155; line-height: 1.65; }
+    .roi-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .slider-row { display: grid; gap: 6px; margin-bottom: 14px; }
+    .slider-row label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: #1e293b; }
+    .slider-row input[type="range"] { width: 100%; accent-color: #0f766e; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .kpi-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px; }
+    .kpi-box strong { display: block; font-size: 24px; color: #0b1f3a; }
+    .kpi-box span { font-size: 11.5px; color: #475569; font-weight: 600; }
+    .action-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .btn-exec {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px;
+      border: 1px solid #0b1f3a; background: #0b1f3a; color: #fff; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .btn-exec.secondary { background: #fff; color: #0b1f3a; }
+    @media (max-width: 860px) { .bp-grid, .phase-grid, .roi-wrap, .kpi-grid { grid-template-columns: 1fr; } }
+    @media print { .topbar, .jump, .action-row { display: none !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="../../index.html">← Executive Portfolio Hub</a>
+    <div class="topbar-right">
+      <span class="topbar-tag">AI COE · ERP MODERNIZATION · PMO</span>
+      <span class="topbar-entity">BOARD-READY TRANSFORMATION BLUEPRINT</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">EXECUTIVE TRANSFORMATION · 90-DAY EXECUTION PLAYBOOK</span>
+      <h1>90-Day Enterprise AI CoE &amp; ERP Modernization Blueprint</h1>
+      <p class="subtitle">Bridging legacy ERP, core financial systems, and governed AI adoption with measurable CFO-grade ROI and PMP/PSM II delivery discipline.</p>
+      <p class="lede">
+        Designed for CIOs, CTOs, Heads of Digital Transformation, and Architecture Steering Committees across Hong Kong &amp; APAC.
+        Select an industry vertical to inspect the target reference stack, regulatory guardrails, 30-60-90 day rollout cadence, and conservative ROI projection.
+      </p>
+      <div class="hero-metrics">
+        <div><strong>05</strong><span>HK/APAC verticals</span></div>
+        <div><strong>90d</strong><span>pilot-to-prod cadence</span></div>
+        <div><strong>100%</strong><span>audit-ready RAID</span></div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="jump" aria-label="Section navigation">
+    <a href="#m1"><b>01</b> Industry Blueprint</a>
+    <a href="#m2"><b>02</b> 30-60-90 Day Cadence</a>
+    <a href="#m3"><b>03</b> Executive ROI Modeler</a>
+  </nav>
+
+  <main>
+    <section class="module" id="m1">
+      <div class="module-head">
+        <span class="mod-num">01</span>
+        <div>
+          <span class="mod-kicker">VERTICAL ARCHITECTURE · COMPLIANCE ALIGNED</span>
+          <h2>Target Operating Architecture by Industry</h2>
+          <p>Switch verticals to view domain-specific integration patterns, high-ROI AI workloads, and Hong Kong regulatory controls.</p>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="ind-tabs" role="group" aria-label="Industry vertical selector">
+          <button type="button" class="ind-btn" data-ind="banking" aria-pressed="true">Banking &amp; WealthTech</button>
+          <button type="button" class="ind-btn" data-ind="insurance" aria-pressed="false">Insurance &amp; Claims Ops</button>
+          <button type="button" class="ind-btn" data-ind="conglomerate" aria-pressed="false">Integrated Resort / Conglomerate</button>
+          <button type="button" class="ind-btn" data-ind="supply" aria-pressed="false">Supply Chain &amp; Manufacturing</button>
+          <button type="button" class="ind-btn" data-ind="public" aria-pressed="false">Public Sector &amp; Exchanges</button>
+        </div>
+        <div id="bpOut" class="bp-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="module" id="m2">
+      <div class="module-head">
+        <span class="mod-num">02</span>
+        <div>
+          <span class="mod-kicker">PMP &amp; PSM II DELIVERY · ZERO BIG-BANG RISK</span>
+          <h2>30-60-90 Day Execution &amp; RAID Governance</h2>
+          <p>Structured delivery phasing balancing rapid executive visibility with strict security, identity, and change-management controls.</p>
+        </div>
+      </div>
+      <div class="phase-grid">
+        <div class="phase-card">
+          <span class="phase-kicker">DAYS 1–30 · FOUNDATION &amp; GUARDRAILS</span>
+          <h3>Charter, Data Readiness &amp; Sandbox</h3>
+          <ul>
+            <li>Establish AI Steering Committee &amp; risk tiering (Read vs. Mutate).</li>
+            <li>Audit ERP / CRM / Data Lake APIs, IAM/IGA roles &amp; data classification.</li>
+            <li>Stand up governed RAG + FinOps gateway with zero standing privilege.</li>
+            <li>Lock 2 flagship business KPIs with CFO / BU Head sponsorship.</li>
+          </ul>
+        </div>
+        <div class="phase-card p2">
+          <span class="phase-kicker">DAYS 31–60 · GOVERNED PILOT</span>
+          <h3>Production Pilot &amp; Eval Gates</h3>
+          <ul>
+            <li>Ship first high-value workflow (e.g., Executive Brief, IDP/OCR, or Exception Triage).</li>
+            <li>Enforce deterministic CI eval gates (&ge;95% groundedness, 100% injection block).</li>
+            <li>Run parallel shadow reconciliation against legacy SOP baseline.</li>
+            <li>Capture immutable SHA-256 audit trails for Risk &amp; Internal Audit sign-off.</li>
+          </ul>
+        </div>
+        <div class="phase-card p3">
+          <span class="phase-kicker">DAYS 61–90 · COE SCALE &amp; ADOPTION</span>
+          <h3>Reusable Platform &amp; Team Enablement</h3>
+          <ul>
+            <li>Transition pilot components into shared AI CoE templates &amp; MCP catalog.</li>
+            <li>Train BU champions and cross-border dev teams on AI-assisted engineering &amp; QA.</li>
+            <li>Activate FinOps chargeback dashboards and quarterly access recertification.</li>
+            <li>Publish 90-day realized ROI report and Wave-2 roadmap for Board review.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="module" id="m3">
+      <div class="module-head">
+        <span class="mod-num">03</span>
+        <div>
+          <span class="mod-kicker">BOARD BUSINESS CASE · CONSERVATIVE ASSUMPTIONS</span>
+          <h2>Interactive Executive ROI &amp; Capacity Modeler</h2>
+          <p>Estimate annual operational capacity unlocked across document processing (IDP/OCR), SOP approvals, and AI-assisted QA/ETL delivery.</p>
+        </div>
+      </div>
+      <div class="panel roi-wrap">
+        <div>
+          <div class="slider-row">
+            <label for="docs">Monthly Enterprise Docs / SOP Tickets <span id="docsVal">15,000 / mo</span></label>
+            <input id="docs" type="range" min="2000" max="60000" step="1000" value="15000" />
+          </div>
+          <div class="slider-row">
+            <label for="mins">Current Manual Handling Time <span id="minsVal">14 min / item</span></label>
+            <input id="mins" type="range" min="4" max="35" step="1" value="14" />
+          </div>
+          <div class="slider-row">
+            <label for="stp">Governed Automation / STP Lift <span id="stpVal">55%</span></label>
+            <input id="stp" type="range" min="20" max="80" step="5" value="55" />
+          </div>
+          <div class="slider-row">
+            <label for="rate">Blended Loaded Ops Cost (HKD/hr) <span id="rateVal">HK$320 / hr</span></label>
+            <input id="rate" type="range" min="180" max="650" step="20" value="320" />
+          </div>
+        </div>
+        <div>
+          <div class="kpi-grid" aria-live="polite">
+            <div class="kpi-box"><strong id="hrsSaved">0</strong><span>Annual Hours Reclaimed</span></div>
+            <div class="kpi-box"><strong id="hkdSaved">HK$0</strong><span>Annual Gross Capacity Value</span></div>
+            <div class="kpi-box"><strong id="fteEq">0.0 FTE</strong><span>Re-deployable Capacity</span></div>
+            <div class="kpi-box"><strong id="payback">0 mo</strong><span>Estimated Platform Payback</span></div>
+          </div>
+          <div class="action-row">
+            <button type="button" class="btn-exec" onclick="window.print()">Print Board Summary (PDF)</button>
+            <a class="btn-exec secondary" href="https://github.com/royzcastle/enterprise-erp-iso20022-ai-bridge" target="_blank" rel="noopener noreferrer">View ERP &amp; ISO 20022 Reference Repo ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" style="max-width:1120px;margin:0 auto;padding:18px 24px 36px;font-size:12px;color:#64748b;">
+    <details>
+      <summary style="cursor:pointer;font-weight:700;color:#334155;">Scope notice</summary>
+      <p style="margin-top:8px;line-height:1.6;">
+        <strong>Confidentiality &amp; Scope Notice:</strong> All blueprints, rollout milestones, and ROI figures are illustrative reference models. No confidential employer metrics or client data are disclosed.
+      </p>
+    </details>
+  </footer>
+
+  <script>
+    const BLUEPRINTS = {
+      banking: {
+        stack: ["ISO 20022 Host-to-Host payment bridge (pain.001 / camt.053)", "Permission-aware RAG over credit, KYC & compliance policies", "Non-Human Identity (NHI) delegation warrants for agent workflows", "Hybrid Cloud / On-Prem LLM gateway with data residency"],
+        workloads: ["Automated treasury & reconciliation exception triage", "Relationship Manager pre-meeting intelligence briefs", "KYC / regulatory circular change-impact extraction (IDP/OCR)", "AI-assisted regression test generation for core banking releases"],
+        controls: ["HKMA GenAI & TM-G-1 risk alignment + model inventory", "Dual-control human approval gates on financial mutations", "Segregation of Duties (SoD) spanning Human + AI Agent roles", "Immutable SHA-256 audit lineage for internal & external audit"]
+      },
+      insurance: {
+        stack: ["Core policy / claims API orchestration & EIM document lake", "Deep-learning OCR/IDP ingestion for medical & claim packets", "Enterprise AI CoE serving Underwriting, Claims & Agency ops", "Azure / GCP / Hybrid multi-cloud landing zone with IAM/PAM"],
+        workloads: ["Straight-through claims pre-adjudication & fraud anomaly flags", "Underwriting workbench copilot with grounded policy citations", "Multilingual (EN / 粵 / 普) agency & customer servicing assist", "Actuarial & ETL data-pipeline quality automation"],
+        controls: ["Insurance Authority (IA) & PDPO personal-data redaction", "Explainable confidence thresholds before claim payout routing", "Zero-Standing-Privilege JIT access for production claim DBs", "Deterministic hallucination & citation release gates"]
+      },
+      conglomerate: {
+        stack: ["SAP ERP (FI/SD/MM) + SuccessFactors HR Tech + Cloud AI CRM", "End-to-end digital SOP platform (frontline ops to CEO Office)", "Executive AI Flash Reporting embedded in Microsoft Teams", "Unified API integration bus connecting 200+ enterprise endpoints"],
+        workloads: ["Automated CEO/Board flash reports & KPI anomaly narratives", "ML demand/revenue regression forecasting & inventory planning", "Asset movement, CapEx & procurement workflow digitization", "AI-assisted QA automation & ETL enrichment pipelines"],
+        controls: ["Role-based entity isolation across multi-property subsidiaries", "Budgeted FinOps circuit breakers per business unit", "Cross-border HK/GBA engineering & vendor SLA governance", "PMP & PSM II staged change adoption with frontline champions"]
+      },
+      supply: {
+        stack: ["Global EDI / ERP / TMS / WMS cloud integration backbone", "Unstructured trade-document data lake (B/L, customs, invoices)", "Event-driven exception management & supplier portal APIs", "Multi-region cloud resilience across APAC & global hubs"],
+        workloads: ["Deep-learning OCR/IDP extraction of shipping & customs docs", "Predictive ETA delay & lane bottleneck ML forecasting", "Automated 3-way freight invoice & surcharge reconciliation", "Trilingual supplier onboarding & SLA exception copilot"],
+        controls: ["Strict idempotency keys on cross-border payment & ERP postings", "Tenant-isolated customer environments (1,500+ scale pattern)", "Automated dead-letter handling & deterministic accounting checks", "Audit-ready SOX / ISO 27001 change & access logs"]
+      },
+      public: {
+        stack: ["High-availability enterprise service bus & sovereign cloud", "Zero-Trust IAM / IGA / PAM with smart-card & MFA controls", "Structured governance PMO & multi-vendor delivery framework", "Accessible bilingual (EN / 繁體中文) digital citizen/member portals"],
+        workloads: ["Policy & tender compliance review assistant (private RAG)", "Automated multilingual inquiry triage & knowledge routing", "ITSM incident correlation & operational resilience summaries", "Legacy system modernization & automated test harnesses"],
+        controls: ["Strict zero-PII-leakage boundaries & local data residency", "Full procurement / RFP transparency & vendor RAID tracking", "WCAG accessibility & multi-viewport responsive standards", "Independent security testing & audit-ready documentation"]
+      }
+    };
+
+    const bpOut = document.getElementById("bpOut");
+    function renderBlueprint(key) {
+      const b = BLUEPRINTS[key] || BLUEPRINTS.banking;
+      bpOut.innerHTML = `
+        <div class="bp-card"><h3>Target Reference Stack</h3><ul>${b.stack.map(x => `<li>${x}</li>`).join("")}</ul></div>
+        <div class="bp-card"><h3>High-ROI AI Workloads</h3><ul>${b.workloads.map(x => `<li>${x}</li>`).join("")}</ul></div>
+        <div class="bp-card"><h3>HK Regulatory &amp; Risk Controls</h3><ul>${b.controls.map(x => `<li>${x}</li>`).join("")}</ul></div>
+      `;
+    }
+    document.querySelectorAll(".ind-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".ind-btn").forEach(b => b.setAttribute("aria-pressed", "false"));
+        btn.setAttribute("aria-pressed", "true");
+        renderBlueprint(btn.dataset.ind);
+      });
+    });
+    renderBlueprint("banking");
+
+    function updateROI() {
+      const docs = Number(document.getElementById("docs").value);
+      const mins = Number(document.getElementById("mins").value);
+      const stp = Number(document.getElementById("stp").value) / 100;
+      const rate = Number(document.getElementById("rate").value);
+      document.getElementById("docsVal").textContent = docs.toLocaleString() + " / mo";
+      document.getElementById("minsVal").textContent = mins + " min / item";
+      document.getElementById("stpVal").textContent = Math.round(stp * 100) + "%";
+      document.getElementById("rateVal").textContent = "HK$" + rate + " / hr";
+
+      const annualHours = Math.round((docs * 12 * mins * stp) / 60);
+      const grossHKD = annualHours * rate;
+      const fte = annualHours / 1920;
+      const implBudgetHKD = 1200000;
+      const paybackMonths = grossHKD > 0 ? Math.max(1, Math.round((implBudgetHKD / grossHKD) * 12)) : 0;
+
+      document.getElementById("hrsSaved").textContent = annualHours.toLocaleString() + " hrs";
+      document.getElementById("hkdSaved").textContent = "HK$" + (grossHKD / 1e6).toFixed(2) + "M";
+      document.getElementById("fteEq").textContent = fte.toFixed(1) + " FTE";
+      document.getElementById("payback").textContent = paybackMonths + " mos";
+    }
+    ["docs", "mins", "stp", "rate"].forEach(id => document.getElementById(id).addEventListener("input", updateROI));
+    updateROI();
+  </script>
+</body>
+</html>

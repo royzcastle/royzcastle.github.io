@@ -1,27 +1,25 @@
-# Selected Showcases
+# Enterprise AI, Solution Architecture & Digital Transformation Portfolio
 
-Public index of Selected Showcases for resume QR use. Scan the QR code on a resume to land here, then choose an area to explore. All four cards lead to interactive views with anonymised, framework-level content.
+Public executive showcase hub for resume QR codes, executive search partners, and architecture panels across Hong Kong & APAC (`https://royzcastle.github.io/`). All views are static, zero-dependency interactive sandboxes with anonymized, framework-level reference content.
 
-## Live
+## Live Interactive Showcases
 
-- Showcase index: `/`
-- AI Executive Brief: `/projects/flash-report/`
-- Governed Agentic Stack: `/projects/rag-stack/`
-- IAM, PAM & AI Identity Governance sandbox: `/projects/iga-pam/`
-- Hyperautomation & Control: `/projects/automation/`
+- **Executive Hub & Instant JD Fit Matcher**: `/` (supports deep links `#track=agentic-ai`, `#track=it-leadership`, `#track=enterprise-sap`, `#track=cyber-iam`, `#track=pmo-delivery` + EN/繁體中文 toggle)
+- **01 · AI Executive Brief**: `/projects/flash-report/` (+ sideload-ready Microsoft Teams Adaptive Card package)
+- **02 · Governed Agentic Stack**: `/projects/rag-stack/`
+- **03 · IGA, PAM & AI Agent Identity Sandbox**: `/projects/iga-pam/`
+- **04 · Hyperautomation & ISO 20022 Control**: `/projects/automation/`
+- **05 · Multi-Agent Orchestration & FinOps Eval Harness**: `/projects/multi-agent-eval/`
+- **06 · 90-Day Enterprise AI CoE & ERP Modernization Blueprint**: `/projects/enterprise-ai-blueprint/`
 
-## What is here
+## Companion Open-Source Python Reference SDKs
 
-- `index.html` — showcase index / resume landing page
-- `assets/` — index styles
-- `projects/flash-report/` — AI Executive Brief project (static, zero dependencies)
-- `projects/rag-stack/` — Governed Agentic Stack reference architecture (interactive, zero dependencies)
-- `projects/iga-pam/` — interactive IAM / PAM / AI-identity governance sandbox (four modules, zero dependencies)
-- `projects/automation/` — interactive hyperautomation & control reference (three modules, zero dependencies)
-- `projects/flash-report/teams/` — Microsoft Teams app manifest, icons and Adaptive Card
-- `projects/flash-report/StarlightAIFlashReport-teams.zip` — sideload-ready Teams package
-- `qr/` — ready-to-print QR codes for a resume (`qr-index.png` / `qr-profile.png` → showcase index; `qr-flash-report.png` → direct Executive Brief)
+- [governed-agentic-ai-gateway](https://github.com/royzcastle/governed-agentic-ai-gateway)
+- [nhi-agent-identity-governance](https://github.com/royzcastle/nhi-agent-identity-governance)
+- [enterprise-erp-iso20022-ai-bridge](https://github.com/royzcastle/enterprise-erp-iso20022-ai-bridge)
 
-The executive brief uses sample data and a fictional brand (Starlight Macau Integrated Resort) for demonstration only.
+## Resume QR Codes (`qr/`)
+- `qr/qr-index.png` & `qr/qr-profile.png` → Executive Hub (`https://royzcastle.github.io/`)
+- `qr/qr-flash-report.png` → AI Executive Brief (`/projects/flash-report/`)
 
-All pages carry a collapsible Scope Notice.
+All pages carry a collapsible Confidentiality & Scope Notice and contain zero personal PII or proprietary employer material.
